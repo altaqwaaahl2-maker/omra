@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#8d6e27">
-    <title>أهل التقوى لخدمات العمرة - رحلة 12/12</title>
+    <title>أهل التقوى لخدمات العمرة - رحلة العطلة الانتصافية 13/1/2027</title>
     <link rel="preconnect" href="https://googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Amiri&family=Cairo:wght@400;600;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+    <link href="https://googleapis.com" rel="stylesheet">
     <style>
         :root { 
             --royal-bg: #f5f7fa;
@@ -50,6 +50,10 @@
         @keyframes smoothSpawn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
         .card-3d { background: var(--card-bg); border-radius: 22px; padding: 20px; margin-bottom: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.04); border: 1px solid var(--border-color); }
         .card-3d h3 { color: var(--dark-gold); margin-bottom: 15px; font-size: 1.2rem; font-family: 'Reem Kufi', sans-serif; border-bottom: 1px solid var(--border-color); padding-bottom: 8px; }
+        .staff-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .staff-item { background: var(--step-bg); border: 1px solid var(--border-color); border-radius: 14px; padding: 12px; text-align: center; }
+        .staff-role { font-size: 0.78rem; color: var(--royal-gold); font-weight: bold; margin-bottom: 4px; }
+        .staff-name { font-size: 0.95rem; font-weight: 700; color: var(--text-main); }
         .route-tracker { display: flex; justify-content: space-between; align-items: center; position: relative; margin: 15px 0 5px; padding: 0 5px; }
         .route-step { text-align: center; flex: 1; position: relative; z-index: 2; }
         .route-dot { width: 32px; height: 32px; border-radius: 50%; background: var(--step-bg); border: 2px solid var(--border-color); margin: 0 auto 5px; display: flex; align-items: center; justify-content: center; font-size: 0.9rem; font-weight: bold; }
@@ -118,16 +122,38 @@
     <header>
         <h1>أهل التقوى لخدمات العمرة</h1>
         <p>خير رفيق إلى البيت العتيق</p>
-        <div class="sub-header">👑 بإشراف الحاج أبو ناصر قيسر 👑</div>
+        <div class="sub-header">👑 رحلة العطلة الانتصافية المباركة (13 / 1 / 2027) 👑</div>
     </header>
     
     <div class="ticker-wrap">
-        <div class="ticker">🕋 رحلة عمرة شهر كانون الأول (12/12) بعد صلاة الفجر مباشرة - رفيقك الذكي في البولمان والحرم بدون إنترنت 🕋</div>
+        <div class="ticker">🕋 رحلة العطلة الانتصافية (13/1/2027) بإشراف الحاج أبو ناصر قيسر والمرشدين الشيخ زاهر جمعة زبادنة والشيخ علاء والإداري أسامة قيسر 🕋</div>
     </div>
     
     <div class="container">
         
         <div id="tab-search" class="tab-content active">
+            <div class="card-3d">
+                <h3>👑 كادر وإدارة رحلة العطلة الانتصافية (13/1/2027)</h3>
+                <div class="staff-grid">
+                    <div class="staff-item">
+                        <div class="staff-role">👑 مشرف الحملة</div>
+                        <div class="staff-name">الحاج أبو ناصر قيسر</div>
+                    </div>
+                    <div class="staff-item">
+                        <div class="staff-role">💼 إداري الرحلة</div>
+                        <div class="staff-name">أ. أسامة قيسر</div>
+                    </div>
+                    <div class="staff-item">
+                        <div class="staff-role">📖 المرشد الديني</div>
+                        <div class="staff-name">الشيخ زاهر جمعة زبادنة</div>
+                    </div>
+                    <div class="staff-item">
+                        <div class="staff-role">📖 المرشد الديني</div>
+                        <div class="staff-name">الشيخ علاء</div>
+                    </div>
+                </div>
+            </div>
+
             <div class="card-3d">
                 <h3>🗺️ خط سير الرحلة ومحطاتنا</h3>
                 <div class="route-tracker" id="route-tracker-box"></div>
@@ -155,7 +181,7 @@
 
                 <div id="status-card-display" style="display:none; margin-top:18px; background: linear-gradient(135deg, #fffcf5, #fdf5e6); border: 2px solid #8d6e27; border-radius: 18px; padding: 22px; text-align: center; box-shadow: 0 10px 25px rgba(141,110,39,0.15);">
                     <div style="font-family: 'Reem Kufi', sans-serif; color: #8d6e27; font-size: 1.3rem; margin-bottom: 5px;">👑 أهل التقوى لخدمات العمرة 👑</div>
-                    <div style="font-size: 0.8rem; color: #64748b; margin-bottom: 12px;">بإشراف الحاج أبو ناصر قيسر - رحلة 12/12</div>
+                    <div style="font-size: 0.8rem; color: #64748b; margin-bottom: 12px;">بإشراف الحاج أبو ناصر قيسر - رحلة العطلة الانتصافية 13/1/2027</div>
                     <div id="status-card-title" style="font-size: 1.25rem; font-weight: bold; color: #1a2332; margin-bottom: 8px;"></div>
                     <div id="status-card-sub" style="font-family: 'Amiri', serif; font-size: 1.25rem; color: #8d6e27; margin-bottom: 15px;"></div>
                     <div class="screenshot-hint">📸 صوّر الشاشة الآن (سكرين شوت) وشاركها مع أهلك!</div>
@@ -178,8 +204,8 @@
             </div>
 
             <div class="card-3d">
-                <h3>⏳ مؤقت انطلاق رحلة 12/12 المباركة</h3>
-                <div class="countdown-title">« متبقي على تحرك البولمانات (12/12 بعد الفجر مباشرة): »</div>
+                <h3>⏳ مؤقت انطلاق رحلة العطلة الانتصافية (13/1/2027)</h3>
+                <div class="countdown-title">« متبقي على تحرك البولمانات المباركة (13 كانون الثاني 2027): »</div>
                 <div class="countdown-container">
                     <div class="countdown-item"><span id="cd-days">00</span><label>أيام</label></div>
                     <div class="countdown-item"><span id="cd-hours">00</span><label>ساعات</label></div>
@@ -189,7 +215,7 @@
             </div>
 
             <div class="card-3d">
-                <h3>📢 برنامج رحلة شهر كانون الأول (12)</h3>
+                <h3>📢 برنامج رحلة العطلة الانتصافية (13/1/2027)</h3>
                 <div class="premium-banner-container">
                     <img id="main-ads-banner" src="program12.jpg" class="premium-banner" alt="برنامج رحلة أهل التقوى">
                 </div>
@@ -279,8 +305,28 @@
                     </div>
                 </div>
             </div>
+
             <div class="card-3d">
-                <h3>🤲 الأدعية المأثورة وآداب السفر (إعداد: يوسف قيسر)</h3>
+                <h3>🕌 مزارات مكة المكرمة (قصص وروحانيات)</h3>
+                <div class="guide-step"><b>🏔️ جبل النور وغار حراء:</b><span class="dua-text">على قمة جبل النور يقع «غار حراء»، المكان الذي كان يتعبد فيه النبي ﷺ الليالي ذوات العدد قبل البعثة، وفيه نزل الوحي لأول مرة بقوله تعالى: «اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ» (رواه البخاري). هناك أشرق نور الإسلام الذي أخرج البشرية من الظلمات إلى النور.</span></div>
+                <div class="guide-step"><b>⛰️ جبل الرحمة وصعيد عرفات:</b><span class="dua-text">يقع خارج حدود الحرم، وهو الركن الأعظم في الحج، وفيه وقف النبي ﷺ في حجة الوداع وألقى خطبته الخالدة، ونزل قوله تعالى: «الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ». قال ﷺ: «الحج عرفة» (رواه الترمذي)، وفيه يباهي الله بأهل الموقف ملائكته.</span></div>
+                <div class="guide-step"><b>⛺ مشعر منى ومزدلفة:</b><span class="dua-text">«مزدلفة» هي المشعر الحرام الذي يبيت فيه الحجاج ليلة العاشر من ذي الحجة ويجمعون فيها الحصيات، أما «منى» فهي أرض النحر ورمي الجمرات، وفيها همّ نبي الله إبراهيم عليه السلام بذبح ابنه إسماعيل طاعةً لله ففداه الله بذبحٍ عظيم، وفيها بايعت الأنصار النبي ﷺ بيعة العقبة.</span></div>
+                <div class="guide-step" style="border-right-color: #16a34a;"><b>💧 منطقة الجعرانة:</b><span class="dua-text">تقع شمال شرق مكة المكرمة، ولها مكانة عظيمة في السيرة؛ إذ نزل بها النبي ﷺ بعد غزوة حنين وقسّم فيها الغنائم، ومنها أحرم بعمرة ليلاً ودخل مكة معتمراً (متفق عليه).</span></div>
+            </div>
+            <div class="card-3d">
+                <h3>🌿 مساجد ومزارات المدينة المنورة (قصص وروحانيات)</h3>
+                <div class="guide-step" style="border-right-color: #16a34a;"><b>🕌 مسجد قباء:</b><span class="dua-text">أول مسجد أُسس على التقوى في الإسلام؛ وضع النبي ﷺ حجر أساسه بيده الشريفة عند وصوله مهاجراً إلى المدينة. قال ﷺ: «مَنْ تَطَهَّرَ فِي بَيْتِهِ ثُمَّ أَتَى مَسْجِدَ قُبَاءَ، فَصَلَّى فِيهِ صَلَاةً، كَانَ لَهُ كَأَجْرِ عُمْرَةٍ» (رواه ابن ماجه).</span></div>
+                <div class="guide-step"><b>🌴 بستان المستظل وبئر أريس (بئر الخاتم):</b><span class="dua-text">يقعان بجوار مسجد قباء؛ في «بستان المستظل» استظل النبي ﷺ تحت شجرة عند قدومه مهاجراً فاجتمع حوله الصحابة فرحين. وبقربه «بئر أريس» الذي جلس النبي ﷺ على حافته مدلياً رجليه وبشّر أبا بكر وعمر وعثمان بالجنة، وفيه سقط خاتم النبي ﷺ من يد عثمان بن عفان رضي الله عنه (متفق عليه).</span></div>
+                <div class="guide-step"><b>🌳 بستان سلمان الفارسي (العالية):</b><span class="dua-text">قصة البحث عن الحقيقة؛ كان سلمان الفارسي رضي الله عنه رقيقاً في هذا البستان، فجاءه النبي ﷺ ومعه الصحابة فغرس له بيده الشريفة ثلاثمائة نخلة فأثمرت كلها في عام واحد بإذن الله إلا نخلة واحدة غرسها عمر، فقلعها النبي ﷺ وغرسها بيده فأثمرت، وبذلك أُعتق سلمان رضي الله عنه (رواه أحمد).</span></div>
+                <div class="guide-step"><b>☁️ مسجد الغمامة (المُصلّى):</b><span class="dua-text">يقع في الجهة الجنوبية الغربية من المسجد النبوي الشريف، وهو الموضع الذي كان يصلي فيه النبي ﷺ صلاة العيدين، وفيه صلى صلاة الاستسقاء فظلّلت السماء غمامة بيضاء وأمطروا بإذن الله (متفق عليه)، كما صلى فيه صلاة الغائب على النجاشي.</span></div>
+                <div class="guide-step"><b>🕌 مساجد الصحابة بجوار الغمامة (أبو بكر، عمر، علي):</b><span class="dua-text">تقع على مقربة من مسجد الغمامة؛ وهي مواضع صلى فيها النبي ﷺ الأعياد أو نزل بها الخلفاء الراشدون (أبو بكر الصديق، وعمر بن الخطاب، وعلي بن أبي طالب رضي الله عنهم) خلال إمامتهم للناس في صلاة العيد، فسميت بأسمائهم تخليداً لذكراهم.</span></div>
+                <div class="guide-step"><b>🧭 مسجد القبلتين (بني سلمة):</b><span class="dua-text">شاهدٌ على أعظم لحظات الطاعة والامتثال؛ فبينما كان النبي ﷺ يصلي بالصحابة صلاة الظهر متجهاً نحو بيت المقدس، نزل عليه الوحي بتحويل القبلة إلى الكعبة المشرفة: «فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ»، فاستدار النبي ﷺ واستدار الصحابة خلفه في الصلاة ذاتها.</span></div>
+                <div class="guide-step"><b>🛡️ المساجد السبعة (مسجد الفتح والخندق):</b><span class="dua-text">تقع عند السفح الغربي لجبل سلع في موقع غزوة الأحزاب (الخندق)؛ وفي «مسجد الفتح» دعا النبي ﷺ ربه ثلاثة أيام (الاثنين والثلاثاء والأربعاء) حتى استجيب له بالبشرى والنصر وهزيمة الأحزاب، وبجواره مواضع رباط الصحابة (سلمان الفارسي، وأبي بكر، وعمر، وعلي، وفاطمة رضي الله عنهم).</span></div>
+                <div class="guide-step"><b>🕌 مسجد الإجابة (بني معاوية):</b><span class="dua-text">يقع شمال البقيع؛ دخل فيه النبي ﷺ وصلى ركعتين ودعا ربه طويلاً، ثم أخبر الصحابة أنه سأل الله ثلاثاً فأعطاه اثنتين ومنعه واحدة: سأله ألا يهلك أمته بالسنة (القحط) فأعطاه، وألا يهلكها بالغرق فأعطاه، وسأله ألا يجعل بأسهم بينهم فمنعه (رواه مسلم).</span></div>
+                <div class="guide-step"><b>📜 مسجد الجمعة (الوادي):</b><span class="dua-text">يقع في بطن وادي رانوناء بين قباء والمسجد النبوي؛ وفيه أدركت النبي ﷺ صلاة الجمعة أثناء هجرته من قباء إلى قلب المدينة، فخطب بالناس وصلى أول جمعة في المدينة المنورة.</span></div>
+            </div>
+            <div class="card-3d">
+                <h3>🤲 الأدعية المأثورة وآداب السفر</h3>
                 <div class="guide-step"><b>🏠 عند الخروج من المنزل:</b><span class="dua-text">«بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ، أَوْ أَزِلَّ أَوْ أُزَلَّ، أَوْ أَظْلِمَ أَوْ أُظْلَمَ، أَوْ أَجْهَلَ أَوْ يُجْهَلَ عَلَيَّ».</span></div>
                 <div class="guide-step"><b>🚌 دعاء ركوب البولمان والسفر:</b><span class="dua-text">«اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ. اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الْأَهْلِ».</span></div>
                 <div class="guide-step"><b>🕌 دعاء دخول المسجد الحرام:</b><span class="dua-text">يقدم رجله اليمنى ويقول: «بِسْمِ اللَّهِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ».</span></div>
@@ -313,6 +359,7 @@
                 <div id="packing-list"></div>
             </div>
         </div>
+
         <div id="tab-admin" class="tab-content">
             <div class="card-3d" id="admin-login-box">
                 <h3>🔒 غرفة الإدارة السرية للمكتب</h3>
@@ -322,7 +369,6 @@
 
             <div class="card-3d" id="admin-panel-box" style="display: none;">
                 <h3>👑 لوحة تحكم حملة أهل التقوى</h3>
-                
                 <h4 style="color:var(--dark-gold); margin-bottom:8px;">🗺️ تحديد محطة الرحلة الحالية (خط السير):</h4>
                 <select id="adm-route-stage">
                     <option value="0">1. الاستعداد والانطلاق من دمشق</option>
@@ -360,338 +406,14 @@
         <div class="office-footer">
             📍 <b>العنوان:</b> دمشق - الميدان - مصطبة سعد الدين - دخلة جامع كنجلية - جانب حلويات المشش.<br>
             📞 <b>للحجز والاستفسار:</b> 0938756892 - 0933264630 - 0993485374 - 0118839270<br>
-            👑 <b>بإشراف:</b> الحاج أبو ناصر قيسر | خير رفيق إلى البيت العتيق
+            👑 <b>مشرف الحملة:</b> الحاج أبو ناصر قيسر | 💼 <b>الإداري:</b> أ. أسامة قيسر<br>
+            📖 <b>المرشدان الدينيان:</b> فضيلة الشيخ زاهر جمعة زبادنة وفضيلة الشيخ علاء
         </div>
     </div>
 
     <nav class="nav-tabs">
         <button class="tab-btn active" onclick="switchTab('tab-search', this)"><span class="icon">🔍</span>بطاقتك</button>
         <button class="tab-btn" onclick="switchTab('tab-manasik', this)"><span class="icon">🕋</span>الطواف والشهادة</button>
-        <button class="tab-btn" onclick="switchTab('tab-guide', this)"><span class="icon">🚌</span>الأدعية والمواقيت</button>
+        <button class="tab-btn" onclick="switchTab('tab-guide', this)"><span class="icon">🕌</span>المزارات والأدعية</button>
         <button class="tab-btn" onclick="switchTab('tab-admin', this)"><span class="icon">🔒</span>الإدارة</button>
     </nav>
-    <script>
-        if ('serviceWorker' in navigator) {
-            const swCode = "const CACHE_NAME='ahl-altaqwa-v3';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE_NAME).then(c=>c.addAll(['./','index.html','program12.jpg']).catch(()=>{})))});self.addEventListener('fetch',e=>{e.respondWith(fetch(e.request).then(r=>{const rc=r.clone();caches.open(CACHE_NAME).then(c=>c.put(e.request,rc));return r}).catch(()=>caches.match(e.request)))});";
-            const blob = new Blob([swCode], { type: 'application/javascript' });
-            navigator.serviceWorker.register(URL.createObjectURL(blob)).catch(() => {});
-        }
-
-        function toggleDarkMode() {
-            document.body.classList.toggle('dark-mode');
-            const isDark = document.body.classList.contains('dark-mode');
-            document.getElementById('dark-btn').innerText = isDark ? '☀️ نهاري' : '🌙 ليلي';
-            localStorage.setItem('dark_mode_12', isDark ? '1' : '0');
-        }
-
-        let currentDuaScale = 1.35;
-        function changeFontSize(delta) {
-            currentDuaScale = Math.min(2.1, Math.max(1.1, currentDuaScale + delta));
-            document.documentElement.style.setProperty('--dua-scale', currentDuaScale + 'rem');
-        }
-
-        const routeStages = ["دمشق", "الحدود", "الميقات", "مكة", "المدينة", "العودة"];
-        function renderRouteTracker() {
-            const activeIdx = parseInt(localStorage.getItem('route_stage_12') || '0');
-            const box = document.getElementById('route-tracker-box');
-            box.innerHTML = '';
-            routeStages.forEach((name, idx) => {
-                let cls = 'route-step';
-                let icon = idx + 1;
-                if (idx < activeIdx) { cls += ' done'; icon = '✓'; }
-                else if (idx === activeIdx) { cls += ' current'; icon = '🚌'; }
-                box.innerHTML += '<div class="' + cls + '"><div class="route-dot">' + icon + '</div><div class="route-label">' + name + '</div></div>';
-            });
-            document.getElementById('adm-route-stage').value = activeIdx;
-        }
-
-        function saveRouteFromAdmin() {
-            localStorage.setItem('route_stage_12', document.getElementById('adm-route-stage').value);
-            renderRouteTracker();
-            alert('✅ تم تحديث محطة الرحلة بنجاح!');
-        }
-
-        function generateCertificate() {
-            const name = document.getElementById('cert-name-input').value.trim();
-            const box = document.getElementById('cert-result');
-            if (!name) { alert('⚠️ يرجى كتابة اسمك الكريم أولاً!'); return; }
-            box.innerHTML = '<div class="cert-box">' +
-                '<div style="font-family:\'Reem Kufi\', sans-serif; font-size:1.4rem; color:#8d6e27; margin-bottom:6px;">🕋 تهنئة عمرة مقبولة 🕋</div>' +
-                '<div style="font-size:0.85rem; color:#64748b; margin-bottom:12px;">تتقدم أسرة <b>أهل التقوى لخدمات العمرة</b> بإشراف الحاج أبو ناصر قيسر بأسمى آيات التهنئة إلى المعتمر/ة:</div>' +
-                '<div style="font-size:1.45rem; font-weight:bold; color:#1a2332; border-bottom:2px dashed #b39245; display:inline-block; padding:0 15px 5px; margin-bottom:12px;">' + name + '</div>' +
-                '<div style="font-family:\'Amiri\', serif; font-size:1.25rem; color:#8d6e27; line-height:1.9;">بمناسبة إتمام مناسك العمرة المباركة لعام 1448هـ - 2026م<br>«تَقَبَّلَ اللَّهُ طَاعَتَكُمْ، وَغَفَرَ ذَنْبَكُمْ، وَأَخْلَفَ عَلَيْكُمْ نَفَقَتَكُمْ»</div>' +
-                '<div class="screenshot-hint">📸 صوّر الشاشة الآن (سكرين شوت) للاحتفاظ بشهادتك!</div>' +
-                '</div>';
-            triggerCelebration();
-            playSound();
-        }
-        function convertCurrency(from) {
-            const usd = document.getElementById('usd-input');
-            const sar = document.getElementById('sar-input');
-            if (from === 'USD') {
-                sar.value = usd.value ? (parseFloat(usd.value) * 3.75).toFixed(2) : '';
-            } else {
-                usd.value = sar.value ? (parseFloat(sar.value) / 3.75).toFixed(2) : '';
-            }
-        }
-
-        function showStatusCard(title, sub) {
-            document.getElementById('status-card-title').innerText = title;
-            document.getElementById('status-card-sub').innerText = sub;
-            document.getElementById('status-card-display').style.display = 'block';
-            triggerCelebration();
-            playSound();
-        }
-
-        let tasbihCount = 0;
-        function countTasbih() {
-            tasbihCount++;
-            document.getElementById('tasbih-btn').innerText = tasbihCount;
-            if (navigator.vibrate) navigator.vibrate(40);
-        }
-        function resetTasbih() {
-            tasbihCount = 0;
-            document.getElementById('tasbih-btn').innerText = 0;
-        }
-
-        const tawafNotes = [
-            { title: "📖 السُّنَّةُ فِي الطَّوَافِ (الشوط 1):", text: "لم يثبت عن النبي ﷺ دعاءٌ مخصصٌ لكل شوط، بل يُشرع للمعتمر في كل شوط أن يكثر من ذكر الله، وتلاوة القرآن، والاستغفار، والدعاء لنفسه وأهله بما شاء من خيري الدنيا والآخرة." },
-            { title: "📖 السُّنَّةُ فِي الطَّوَافِ (الشوط 2):", text: "أكثر من قول: «سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ»، وادعُ الله بما يفتح به عليك." },
-            { title: "📖 السُّنَّةُ فِي الطَّوَافِ (الشوط 3):", text: "أكثر من الاستغفار والصلاة على النبي ﷺ، والدعاء لوالديك وأهلك والمسلمين." },
-            { title: "📖 السُّنَّةُ فِي الطَّوَافِ (الشوط 4):", text: "ادعُ الله بقبول عمرتك ومغفرة ذنوبك، ولا تنسَ عند الركن اليماني قول: «رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ»." },
-            { title: "📖 السُّنَّةُ فِي الطَّوَافِ (الشوط 5):", text: "أكثر من الدعاء بالهداية والثبات وحسن الخاتمة، فالدعاء في الطواف من مواطن الإجابة." },
-            { title: "📖 السُّنَّةُ فِي الطَّوَافِ (الشوط 6):", text: "أكثر من: «لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ»." },
-            { title: "📖 السُّنَّةُ فِي الطَّوَافِ (الشوط 7 والأخير):", text: "اختم طوافك بالتكبير عند الحجر الأسود، ثم توجه خلف مقام إبراهيم لصلاة ركعتي الطواف." }
-        ];
-
-        let currentTawaf = 1;
-        let currentSai = 1;
-
-        function nextTawaf() {
-            if (currentTawaf < 7) {
-                currentTawaf++;
-                document.getElementById('tawaf-count').innerText = currentTawaf;
-                document.getElementById('tawaf-dua-title').innerText = tawafNotes[currentTawaf - 1].title;
-                document.getElementById('tawaf-dua-text').innerText = tawafNotes[currentTawaf - 1].text;
-                if (currentTawaf === 7) document.getElementById('tawaf-btn').innerText = "✅ إتمام الشوط السابع والأخير";
-            } else {
-                alert("تقبل الله طوافك! 🕋 توجه الآن لصلاة ركعتين خلف مقام إبراهيم ثم اشرب من ماء زمزم.");
-                triggerCelebration();
-            }
-        }
-
-        function resetTawaf() {
-            currentTawaf = 1;
-            document.getElementById('tawaf-count').innerText = 1;
-            document.getElementById('tawaf-dua-title').innerText = tawafNotes[0].title;
-            document.getElementById('tawaf-dua-text').innerText = tawafNotes[0].text;
-            document.getElementById('tawaf-btn').innerText = "➕ أتممت الشوط، انتقل للشوط التالي";
-        }
-
-        function nextSai() {
-            if (currentSai < 7) {
-                currentSai++;
-                document.getElementById('sai-count').innerText = currentSai;
-                let dir = (currentSai % 2 === 1) ? "📍 من الصفا إلى المروة" : "📍 من المروة إلى الصفا";
-                document.getElementById('sai-direction').innerText = dir + " (شوط " + currentSai + " من 7)";
-                if (currentSai === 7) document.getElementById('sai-btn').innerText = "✅ إتمام الشوط السابع عند المروة";
-            } else {
-                alert("عمرة مقبولة وسعي مشكور! 🤲 توجه الآن للحلق أو التقصير للتحلل من الإحرام.");
-                triggerCelebration();
-            }
-        }
-
-        function resetSai() {
-            currentSai = 1;
-            document.getElementById('sai-count').innerText = 1;
-            document.getElementById('sai-direction').innerText = "📍 من الصفا إلى المروة (شوط 1 من 7)";
-            document.getElementById('sai-btn').innerText = "➕ أتممت الشوط، انتقل للشوط التالي";
-        }
-        const globalPrayerTimes = {
-            SY: { "دمشق": { "الفجر": "05:15 ص", "الظهر": "12:25 م", "العصر": "03:35 م", "المغرب": "06:00 م", "العشاء": "07:30 م" } },
-            JO: { "عمان": { "الفجر": "05:20 ص", "الظهر": "12:28 م", "العصر": "03:38 م", "المغرب": "06:05 م", "العشاء": "07:35 م" } },
-            SA: { "مكة المكرمة": { "الفجر": "05:30 ص", "الظهر": "12:15 م", "العصر": "03:30 م", "المغرب": "05:45 م", "العشاء": "07:15 م" }, "المدينة المنورة": { "الفجر": "05:35 ص", "الظهر": "12:18 م", "العصر": "03:25 م", "المغرب": "05:35 م", "العشاء": "07:05 م" } }
-        };
-
-        function updateProvinces() {
-            const countryKey = document.getElementById('country-select').value;
-            const provinceSelect = document.getElementById('province-select'); provinceSelect.innerHTML = "";
-            Object.keys(globalPrayerTimes[countryKey]).forEach(p => { let opt = document.createElement('option'); opt.value = p; opt.innerText = p; provinceSelect.appendChild(opt); });
-            updatePrayerTimes();
-        }
-        function updatePrayerTimes() {
-            const countryKey = document.getElementById('country-select').value; const provinceKey = document.getElementById('province-select').value;
-            const container = document.getElementById('prayer-times-container'); if (!provinceKey) return;
-            let html = ""; for(let prayer in globalPrayerTimes[countryKey][provinceKey]) { html += '<div class="prayer-time-row"><span>' + prayer + '</span><span>' + globalPrayerTimes[countryKey][provinceKey][prayer] + '</span></div>'; }
-            container.innerHTML = html;
-        }
-
-        const packingItems = [
-            "جواز السفر الأصلي وتأشيرة العمرة",
-            "الرداء والإزار (المناشف) في حقيبة اليد بالبولمان",
-            "نعلين مريحين يكشفان الكعبين",
-            "حقيبة سفر واحدة فقط (حسب تعليمات العودة)",
-            "الأدوية الشخصية ومرطب للجلد غير معطر",
-            "شاحن الهاتف المحمول وبطارية احتياطية"
-        ];
-
-        const defaultPilgrims = [
-            { name: "أسامة قيسر", father: "محمد ثابت", passport: "02828836", bus: "بولمان 1", seat: "مقعد 1", status: "صادرة وجاهزة على المسار الإلكتروني ✅" },
-            { name: "محمد الديك", father: "علي", passport: "000401704", bus: "بولمان 1", seat: "مقعد 2", status: "صادرة وجاهزة على المسار الإلكتروني ✅" }
-        ];
-
-        const defaultNotices = "🚌 التجمع للانطلاق: يوم 12/12 بعد صلاة الفجر مباشرة.\n⚠️ يرجى إحضار الإحرام والنعلين في حقيبة اليد داخل البولمان.\n🧳 يسمح بالعودة بحقيبة واحدة فقط + عبوة مياه زمزم.";
-
-        if (!localStorage.getItem('pilgrims_db_12')) localStorage.setItem('pilgrims_db_12', JSON.stringify(defaultPilgrims));
-        if (!localStorage.getItem('banner_url_12')) localStorage.setItem('banner_url_12', 'program12.jpg');
-        if (!localStorage.getItem('campaign_notices')) localStorage.setItem('campaign_notices', defaultNotices);
-
-        window.onload = function() {
-            if (localStorage.getItem('dark_mode_12') === '1') toggleDarkMode();
-            renderRouteTracker();
-            updateProvinces();
-            startCountdown();
-            renderPackingList();
-            refreshMediaUI();
-            renderAdminList();
-        };
-
-        function switchTab(tabId, btn) {
-            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
-            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-            document.getElementById(tabId).classList.add('active');
-            btn.classList.add('active');
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-
-        function startCountdown() {
-            const targetDate = new Date("December 12, 2026 05:00:00").getTime();
-            function updateTimer() {
-                const now = new Date().getTime();
-                const diff = targetDate - now;
-                if(diff < 0) return;
-                document.getElementById("cd-days").innerText = Math.floor(diff / (1000 * 60 * 60 * 24)).toString().padStart(2, '0');
-                document.getElementById("cd-hours").innerText = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)).toString().padStart(2, '0');
-                document.getElementById("cd-minutes").innerText = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60)).toString().padStart(2, '0');
-                document.getElementById("cd-seconds").innerText = Math.floor((diff % (1000 * 60)) / 1000).toString().padStart(2, '0');
-            }
-            updateTimer();
-            setInterval(updateTimer, 1000);
-        }
-        function renderPackingList() {
-            const container = document.getElementById('packing-list');
-            let saved = JSON.parse(localStorage.getItem('packing_state')) || {};
-            container.innerHTML = '';
-            packingItems.forEach((item, idx) => {
-                let isChecked = saved[idx] ? 'checked' : '';
-                let div = document.createElement('div');
-                div.className = 'checklist-item ' + isChecked;
-                div.innerHTML = '<input type="checkbox" ' + isChecked + ' onchange="togglePack(' + idx + ')"> <span>' + item + '</span>';
-                container.appendChild(div);
-            });
-        }
-
-        function togglePack(idx) {
-            let saved = JSON.parse(localStorage.getItem('packing_state')) || {};
-            saved[idx] = !saved[idx];
-            localStorage.setItem('packing_state', JSON.stringify(saved));
-            renderPackingList();
-        }
-
-        function refreshMediaUI() {
-            const url = localStorage.getItem('banner_url_12');
-            document.getElementById('main-ads-banner').src = url;
-            document.getElementById('adm-banner-url').value = url;
-            const notices = localStorage.getItem('campaign_notices');
-            document.getElementById('campaign-notices-display').innerText = notices;
-            document.getElementById('adm-notices-text').value = notices;
-        }
-
-        function saveNoticesFromAdmin() {
-            localStorage.setItem('campaign_notices', document.getElementById('adm-notices-text').value.trim());
-            refreshMediaUI();
-            alert('✅ تم نشر التنبيهات للمعتمرين بنجاح!');
-        }
-
-        function saveMediaFromAdmin() {
-            localStorage.setItem('banner_url_12', document.getElementById('adm-banner-url').value.trim());
-            refreshMediaUI();
-            alert('✅ تم تحديث الصورة بنجاح!');
-        }
-
-        function loginAdmin() {
-            if (document.getElementById('admin-pass').value === '5555') {
-                document.getElementById('admin-login-box').style.display = 'none';
-                document.getElementById('admin-panel-box').style.display = 'block';
-            } else { alert('❌ كلمة المرور غير صحيحة!'); }
-        }
-
-        function addPilgrimFromAdmin() {
-            const name = document.getElementById('p-name').value.trim();
-            const father = document.getElementById('p-father').value.trim();
-            const passport = document.getElementById('p-passport').value.trim();
-            const bus = document.getElementById('p-bus').value.trim() || 'يحدد لاحقاً';
-            const seat = document.getElementById('p-seat').value.trim() || 'يحدد لاحقاً';
-            const status = document.getElementById('p-status').value;
-            if (!name || !passport) { alert('⚠️ يرجى إدخال الاسم ورقم الجواز!'); return; }
-            let db = JSON.parse(localStorage.getItem('pilgrims_db_12')) || [];
-            db.push({ name, father, passport, bus, seat, status });
-            localStorage.setItem('pilgrims_db_12', JSON.stringify(db));
-            document.getElementById('p-name').value = ''; document.getElementById('p-passport').value = '';
-            renderAdminList(); alert('✅ تم حفظ المعتمر بنجاح!');
-        }
-
-        function deletePilgrim(index) {
-            let db = JSON.parse(localStorage.getItem('pilgrims_db_12'));
-            db.splice(index, 1); localStorage.setItem('pilgrims_db_12', JSON.stringify(db));
-            renderAdminList();
-        }
-
-        function renderAdminList() {
-            const container = document.getElementById('admin-pilgrims-list');
-            let db = JSON.parse(localStorage.getItem('pilgrims_db_12')) || []; container.innerHTML = '';
-            db.forEach((p, idx) => {
-                let div = document.createElement('div'); div.className = 'admin-item-row';
-                div.innerHTML = '<span>👤 ' + p.name + ' (' + p.bus + ' - ' + p.seat + ')</span> <button class="btn-del" onclick="deletePilgrim(' + idx + ')">حذف</button>';
-                container.appendChild(div);
-            });
-        }
-
-        function checkPilgrim() {
-            const searchInput = document.getElementById('search-input').value.trim().toLowerCase();
-            const resultBox = document.getElementById('search-result');
-            if(!searchInput) { resultBox.innerHTML = '<p style="color:#ef4444; font-weight:bold; margin-top:15px; text-align:center;">⚠️ يرجى كتابة الاسم للبحث أولاً!</p>'; return; }
-            let db = JSON.parse(localStorage.getItem('pilgrims_db_12')) || [];
-            const found = db.filter(p => p.name.toLowerCase().includes(searchInput) || p.passport.toLowerCase() === searchInput);
-            if(found.length > 0) {
-                let htmlResults = "";
-                found.forEach(p => {
-                    htmlResults += '<div class="vip-ticket"><div class="ticket-header"><b style="color:#8d6e27; font-size:1.1rem;">🕋 بطاقة معتمر VIP - أهل التقوى 🕋</b><br><span style="font-size:0.8rem; color:#64748b;">رحلة كانون الأول (12/12) - بإشراف الحاج أبو ناصر قيسر</span></div><div class="ticket-row"><span>👤 الاسم:</span><span>' + p.name + ' بن ' + (p.father || '-') + '</span></div><div class="ticket-row"><span>🛂 رقم الجواز:</span><span>' + p.passport + '</span></div><div class="ticket-row"><span>🚌 البولمان:</span><span style="color:#8d6e27;">' + p.bus + '</span></div><div class="ticket-row"><span>💺 رقم المقعد:</span><span style="color:#8d6e27;">' + p.seat + '</span></div><div class="ticket-row"><span>🟢 التأشيرة:</span><span style="color:#23c55e;">' + p.status + '</span></div><div class="screenshot-hint">📸 صوّر الشاشة الآن (سكرين شوت) للاحتفاظ ببطاقتك!</div></div>';
-                });
-                resultBox.innerHTML = htmlResults; triggerCelebration(); playSound();
-            } else { resultBox.innerHTML = '<p style="color:#ef4444; font-weight:bold; margin-top:15px; text-align:center;">❌ لم نجد بيانات مطابقة.</p>'; }
-        }
-
-        function playSound() {
-            let audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-            let oscillator = audioCtx.createOscillator(); let gainNode = audioCtx.createGain();
-            oscillator.connect(gainNode); gainNode.connect(audioCtx.destination);
-            oscillator.frequency.setValueAtTime(523.25, audioCtx.currentTime); gainNode.gain.setValueAtTime(0.08, audioCtx.currentTime);
-            oscillator.start(); oscillator.stop(audioCtx.currentTime + 0.3);
-        }
-
-        function triggerCelebration() {
-            const canvas = document.getElementById('celebration-canvas'); const ctx = canvas.getContext('2d');
-            canvas.style.display = 'block'; canvas.width = window.innerWidth; canvas.height = window.innerHeight;
-            let particles = [];
-            for (let i = 0; i < 60; i++) { particles.push({ x: canvas.width / 2, y: canvas.height / 2, vx: (Math.random() - 0.5) * 10, vy: (Math.random() - 0.5) * 10, alpha: 1, color: 'hsl(' + (Math.random() * 40 + 35) + ', 100%, 50%)' }); }
-            function animate() {
-                ctx.clearRect(0, 0, canvas.width, canvas.height); let alive = false;
-                particles.forEach(p => { p.x += p.vx; p.y += p.vy; p.vy += 0.08; p.alpha -= 0.02; if (p.alpha > 0) { alive = true; ctx.globalAlpha = p.alpha; ctx.fillStyle = p.color; ctx.beginPath(); ctx.arc(p.x, p.y, 4, 0, Math.PI * 2); ctx.fill(); } });
-                if (alive) requestAnimationFrame(animate); else canvas.style.display = 'none';
-            }
-            animate();
-        }
-    </script>
-</body>
-</html>
